@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Поздравление для ребёнка от Деда Мороза и Снегурочки</title>
+<meta name="description" content="Закажите индивидуальное видеопоздравление для своего ребёнка от Деда Мороза и Снегурочки в Telegram.">
+<meta property="og:title" content="Поздравление для ребёнка от Деда Мороза и Снегурочки">
+<meta property="og:description" content="Индивидуальное видеопоздравление в Telegram">
+<meta property="og:image" content="ava.jpg">
+<meta name="theme-color" content="#0b1d3a">
+<style>
+@font-face{font-family:M;src:url(m-cyr.woff2) format("woff2");font-weight:100 900;unicode-range:U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:M;src:url(m-lat.woff2) format("woff2");font-weight:100 900;unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{min-height:100%}
+body{font-family:M,system-ui,sans-serif;color:#fff;background:radial-gradient(120% 80% at 50% 0%,#1f4a8a 0%,#0b1d3a 55%,#07122a 100%);min-height:100vh;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+.snow{position:fixed;inset:0;pointer-events:none;z-index:0}
+.snow i{position:absolute;top:-10px;width:6px;height:6px;border-radius:50%;background:#fff;opacity:.8;animation:fall linear infinite}
+@keyframes fall{to{transform:translate3d(30px,110vh,0)}}
+main{position:relative;z-index:1;max-width:480px;margin:0 auto;padding:calc(24px + env(safe-area-inset-top)) 20px calc(28px + env(safe-area-inset-bottom));display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;min-height:100vh;min-height:100dvh}
+.tag{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#ffd98a;background:rgba(255,217,138,.12);border:1px solid rgba(255,217,138,.35);padding:7px 14px;border-radius:99px}
+.photo{margin:22px 0 20px;width:min(78vw,300px);aspect-ratio:1;border-radius:28px;overflow:hidden;box-shadow:0 0 0 4px rgba(255,255,255,.12),0 20px 60px rgba(0,0,0,.45),0 0 80px rgba(255,200,120,.25)}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+h1{font-size:clamp(26px,7.4vw,36px);line-height:1.18;font-weight:800}
+h1 b{color:#ffd98a}
+.cta{margin-top:28px;width:100%;display:flex;align-items:center;justify-content:center;gap:10px;padding:19px 20px;border-radius:18px;background:linear-gradient(180deg,#36a8ff,#1c7ef0);color:#fff;text-decoration:none;font-size:19px;font-weight:800;box-shadow:0 12px 30px rgba(28,126,240,.45);animation:pulse 2.2s ease-in-out infinite}
+.cta svg{width:24px;height:24px;flex:none}
+@keyframes pulse{50%{transform:scale(1.03);box-shadow:0 16px 40px rgba(28,126,240,.6)}}
+</style>
+</head>
+<body>
+<div class="snow" id="snow"></div>
+<main>
+ <div class="tag">🎄 Новогоднее чудо</div>
+ <div class="photo"><img src="ava.jpg" alt="Дед Мороз и Снегурочка" width="320" height="320"></div>
+ <h1>Закажите поздравление для&nbsp;своего ребёнка от&nbsp;<b>Деда Мороза и&nbsp;Снегурочки</b></h1>
+ <a class="cta" id="cta" href="https://t.me/aipozdravleniya_bot"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 13.3 1.8 11.8c-1-.3-1-1 .2-1.5L20.6 3.1c.9-.3 1.6.2 1.3 1.2z"/></svg>Перейти</a>
+</main>
+<script>
+// Meta Pixel: вписать ID, чтобы клик по кнопке считался событием Lead
+var PIXEL_ID='';
+if(PIXEL_ID){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init',PIXEL_ID);fbq('track','PageView')}
+document.querySelectorAll('a.cta').forEach(function(a){a.addEventListener('click',function(){if(window.fbq)fbq('track','Lead')})});
+var s=document.getElementById('snow');for(var i=0;i<40;i++){var e=document.createElement('i'),z=Math.random()*5+2;e.style.cssText='left:'+Math.random()*100+'%;width:'+z+'px;height:'+z+'px;opacity:'+(Math.random()*.6+.3)+';animation-duration:'+(Math.random()*8+7)+'s;animation-delay:-'+Math.random()*15+'s';s.appendChild(e)}
+</script>
+</body>
+</html>
